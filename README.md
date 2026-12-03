@@ -34,3 +34,13 @@ marketing-analytics-portfolio/
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+## Live Demo (Streamlit App)
+
+**Coba aplikasi interaktifnya di sini:** [Marketing Campaign Response & ROI Predictor](https://marketing-campaign-predictor-ananda.streamlit.app/)
+
+Aplikasi web ini dibangun menggunakan **Streamlit** sebagai alat simulasi bagi *Marketing Analyst* untuk mengevaluasi kelayakan target kampanye sebelum mengeluarkan biaya kontak:
+- **Input Interaktif (12 Fitur + Asumsi Biaya/Revenue):** Mengatur profil pendapatan, *recency*, *tenure*, jumlah anak, perilaku belanja lintas *channel*, serta asumsi *cost* dan *revenue* kampanye.
+- **1-Klik Preset Segmen:** Membandingkan secara instan skenario pelanggan (*Hot VIP Lead*, *VIP (Median)*, *Established Families*, *Deal-Hunter Families*, *Low-Spend Browsers*).
+- **Keputusan Berbasis Break-Even ROI:** Model *Gradient Boosting* (`ROC-AUC 0,881`) memprediksi probabilitas respons dan memberi rekomendasi **`LAYAK DITARGET`** atau **`LEWATI DULU (SKIP)`** berdasarkan ambang impas (`Cost / Revenue = 27,3%`).
+- **Segmentasi Otomatis & Explainability:** Menampilkan segmen *K-Means* (`k=4`), proyeksi profit untuk 100 pelanggan serupa, serta grafik *Feature Importance*.
