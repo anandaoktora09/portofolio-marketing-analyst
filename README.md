@@ -20,7 +20,7 @@ Proyek portofolio **Data Analyst / Marketing Analytics** menggunakan dataset [Ma
 marketing-analytics-portfolio/
 ├── app.py                              # Aplikasi interaktif Streamlit
 ├── campaign_response_model.joblib      # Model Gradient Boosting terlatih
-├── marketing_analytics_portfolio.ipynb # Notebook analisis (Google Colab)
+├── Portofolio_untuk_Marketing_Analytics.ipynb # Notebook analisis (Google Colab)
 ├── requirements.txt                    # Dependencies Python
 ├── data/
 │   ├── ifood_df.csv                    # Dataset sumber (Kaggle)
